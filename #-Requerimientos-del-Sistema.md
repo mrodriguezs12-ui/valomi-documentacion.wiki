@@ -1,5 +1,3 @@
-# Requerimientos del Sistema
-
 ## Requerimientos Funcionales
 
 | Código | Descripción |
