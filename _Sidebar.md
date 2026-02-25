@@ -3,7 +3,7 @@
 - [Inicio](Home)
 
 ## Análisis
-- [Requerimientos del Sistema](Requerimientos-del-Sistema)
+- [Requerimientos del Sistema](Requerimientos del Sistema)
 
 ## Diseño
 - [Arquitectura del Sistema](Arquitectura-del-Sistema)
