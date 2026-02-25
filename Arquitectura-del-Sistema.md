@@ -1,5 +1,3 @@
-# Arquitectura del Sistema
-
 ## Tipo de Arquitectura
 Arquitectura en capas (Cliente-Servidor)
 
