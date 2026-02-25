@@ -1,5 +1,3 @@
-# Diseño del Sistema por Módulos
-
 ## 1. Módulo de Usuarios
 - Registro
 - Inicio de sesión
