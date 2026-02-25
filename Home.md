@@ -1,5 +1,12 @@
 # Aplicativo Web Inteligente para Recomendación y Venta de Muebles
 
+## Autores
+
+| Nombre Completo | Correo Electrónico |
+|-----------------|-------------------|
+| Adrian Camaño Delgado | adrian@email.com |
+| Milton Jovanni Rodriguez Silva | milton@email.com |
+
 ## Descripción General
 Este proyecto consiste en el desarrollo de una plataforma web inteligente que permite la recomendación, configuración modular 3D y venta digital de muebles.
 
