@@ -1,13 +1,26 @@
-### LISTADO DE REQUERIMIENTOS 
+# Requerimientos del Sistema
 
-***
-|Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
-|-|-|-|-|
-|Elsa Patero|Eldoc Thor|SI|08/26/2026|
+## Requerimientos Funcionales
 
+| Código | Descripción |
+|--------|-------------|
+| RF1 | Registro de usuario |
+| RF2 | Inicio de sesión |
+| RF5 | Visualización de catálogo |
+| RF8 | Visualización modelo 3D |
+| RF10 | Cambio de color en tiempo real |
+| RF13 | Cálculo dinámico de precio |
+| RF16 | Generación automática de cotización |
+| RF19 | Agregar al carrito |
+| RF22 | Gestión de productos (Admin) |
 
+## Requerimientos No Funcionales
 
-| Nro. | Descripción |
-|-|-|
-|1.  | El usuario desea realizar una operación matemática, que permita sumar 2 números,  se espera que solo sean enteros positivos. La interacción debe ser por consola. Después de realizar la operación se espera un mensaje "Suma realizada entre num1 y num2 = resultado " | 
-|2.  | El usuario desea contar con un menú para poder escoger la operación a realizar y poder salir del programa. |
+| Código | Descripción |
+|--------|-------------|
+| RNF1 | Tiempo de respuesta menor a 3 segundos |
+| RNF3 | Interfaz intuitiva |
+| RNF4 | Diseño responsive |
+| RNF6 | Contraseñas cifradas |
+| RNF7 | Prevención de SQL Injection |
+| RNF11 | Arquitectura escalable |
