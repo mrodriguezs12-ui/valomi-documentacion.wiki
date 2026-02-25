@@ -2,10 +2,11 @@
 
 ## Autores
 
-| Nombre Completo | Correo Electrónico |
-|-----------------|-------------------|
-| Adrian Camaño Delgado | adrian@email.com |
-| Milton Jovanni Rodriguez Silva | milton@email.com |
+| Nombre Completo | Correo Electrónico | Rol |
+|-----------------|-------------------| -------------------|
+| Adrian Camaño Delgado | acamnod@ucentral.edu.co | Desarrollador |
+| Milton Jovanni Rodriguez Silva | mrodriguezs12@ucentral.edu.co | Desarrollador |
+| Giovanny Alexander Briceños Riveros | vinni9@gmail.com | Supervisor |
 
 ## Descripción General
 Este proyecto consiste en el desarrollo de una plataforma web inteligente que permite la recomendación, configuración modular 3D y venta digital de muebles.
