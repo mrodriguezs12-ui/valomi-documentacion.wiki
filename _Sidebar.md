@@ -8,3 +8,7 @@
 #### DISEÑO ####
 [Prototipo](Prototipo)
 ***
+
+#### ARQUITECTURA DEL SISTEMA ####
+[Arquitectura del Sistema](Arquitectura del Sistema)
+***
