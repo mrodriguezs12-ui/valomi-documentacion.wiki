@@ -4,6 +4,8 @@
 
 ## Análisis
 - [Requerimientos del Sistema](1.-Requerimientos-del-Sistema)
+- [Historia De Usuario](Historia De Usuario)
+
 
 ## Diseño
 - [Arquitectura del Sistema](2.-Arquitectura-del-Sistema)
