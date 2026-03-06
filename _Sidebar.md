@@ -4,7 +4,7 @@
 
 ## Análisis
 - [Requerimientos del Sistema](1.-Requerimientos-del-Sistema)
-- [Historia De Usuario](Historia De Usuario)
+- [Historia De Usuario](Historia-De-Usuario)
 
 
 ## Diseño
