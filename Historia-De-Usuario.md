@@ -1,14 +1,8 @@
-Las historias de usuario describen las funcionalidades del sistema desde la perspectiva del usuario, explicando qué necesita hacer, por qué lo necesita y cuáles son los criterios que deben cumplirse para considerar que la funcionalidad está completa.
-
----
-
-# 4. Historias de Usuario
-
 Las historias de usuario describen las funcionalidades del sistema desde la perspectiva de quien lo usa, explicando qué necesita hacer, por qué lo necesita y cuáles son los criterios que deben cumplirse para considerar que la funcionalidad está completa y correctamente implementada.
 
 ---
 
-## 4.1 Gestión de Usuarios
+## Gestión de Usuarios
 
 ---
 
@@ -127,7 +121,7 @@ El usuario ha terminado de usar la plataforma y desea salir de su cuenta. Hace c
 
 ---
 
-## 4.2 Catálogo de Productos
+## Catálogo de Productos
 
 ---
 
@@ -177,7 +171,7 @@ El usuario encuentra un mueble en el catálogo que le interesa. Hace clic en "Ve
 
 ---
 
-## 4.3 Sistema de Recomendación
+## Sistema de Recomendación
 
 ---
 
@@ -204,7 +198,7 @@ El usuario registrado ha indicado en su perfil que le gustan los muebles de esti
 
 ---
 
-## 4.4 Carrito de Compras
+## Carrito de Compras
 
 ---
 
@@ -254,7 +248,7 @@ El usuario accede a su carrito y ve que tiene 3 productos. Decide que quiere 2 u
 
 ---
 
-## 4.5 Pedidos
+## Pedidos
 
 ---
 
@@ -306,7 +300,7 @@ El usuario desea saber en qué estado está un pedido que realizó la semana pas
 
 ---
 
-## 4.6 Panel de Administración
+## Panel de Administración
 
 ---
 
