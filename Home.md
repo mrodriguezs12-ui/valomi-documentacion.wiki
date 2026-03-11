@@ -9,31 +9,20 @@
 | Giovanny Alexander Briceños Riveros | vinni9@gmail.com | Supervisor |
 
 ## Descripción General
-Este proyecto consiste en el desarrollo de una plataforma web inteligente que permite la recomendación, configuración modular 3D y venta digital de muebles.
 
-El sistema integra:
-- Configurador modular 3D interactivo
-- Sistema de recomendación basado en atributos
-- Simulador de cotización dinámica
-- Carrito de compras
-- Panel administrativo
+¿Qué es el sistema?
+
+El Aplicativo Web Inteligente para Recomendación y Venta de Muebles es una plataforma de comercio electrónico diseñada específicamente para el sector mueblero. Se trata de un sistema web accesible desde cualquier navegador moderno, que permite a los usuarios explorar un catálogo digital de muebles, recibir sugerencias personalizadas de productos, agregar artículos a un carrito de compras y realizar pedidos en línea, todo dentro de una interfaz amigable y fácil de usar.
+El sistema combina funcionalidades típicas de una tienda en línea con un motor de recomendación basado en las preferencias y el comportamiento del usuario dentro de la plataforma, logrando así una experiencia de compra más personalizada e intuitiva.
 
 ## Problema que Resuelve
-Las plataformas tradicionales de venta de muebles utilizan catálogos estáticos que no permiten personalización dinámica ni visualización interactiva.
 
-Este sistema mejora la experiencia del usuario mediante personalización en tiempo real y cálculo automático de precios.
+El sector de comercialización de muebles enfrenta un problema estructural en su proceso de digitalización: la mayoría de las plataformas existentes presentan catálogos estáticos con imágenes y descripciones básicas, sin ofrecer herramientas que guíen al usuario hacia el producto más adecuado para sus necesidades.
+Esta limitación genera consecuencias negativas tanto para el cliente como para el negocio:
 
-## Arquitectura General
-El sistema está basado en arquitectura en capas:
+- El cliente no encuentra rápidamente el mueble que busca y abandona la plataforma sin comprar.
+- El cliente siente incertidumbre ante la falta de información personalizada.
+- El negocio pierde ventas potenciales por la baja calidad de la experiencia digital.
+- Los procesos de atención al cliente son lentos porque dependen de asesoría manual o presencial.
 
-Frontend (Interfaz de Usuario)
-Backend (Lógica de Negocio)
-Base de Datos (Gestión de Información)
-
-## Documentación
-- Requerimientos del Sistema
-- Arquitectura del Sistema
-- Diseño por Módulos
-- Modelo de Base de Datos
-- Metodología
-- Manual de Usuario
+Este sistema resuelve ese problema al ofrecer un catálogo dinámico, filtros de búsqueda, recomendaciones inteligentes basadas en atributos del producto y preferencias del usuario, junto con un proceso de compra completo que incluye carrito, pedidos e historial.
