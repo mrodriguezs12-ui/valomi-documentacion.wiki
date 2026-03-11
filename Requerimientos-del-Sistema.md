@@ -1,6 +1,3 @@
-
-# Requerimientos del Sistema
-
 Los requerimientos definen las funciones, características y restricciones de calidad que el sistema debe cumplir para satisfacer las necesidades identificadas. Se clasifican en dos tipos:
 
 - **Requerimientos Funcionales (RF):** describen qué debe hacer el sistema, es decir, las acciones y comportamientos que el sistema debe ejecutar.
