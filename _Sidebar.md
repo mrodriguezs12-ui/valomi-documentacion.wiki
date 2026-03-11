@@ -1,6 +1,6 @@
 ## Documentación del Proyecto
 
-- [Inicio](Descripción-General)
+- [Descripción General](Descripción-General)
 
 ## Análisis
 - [Requerimientos del Sistema](1.-Requerimientos-del-Sistema)
