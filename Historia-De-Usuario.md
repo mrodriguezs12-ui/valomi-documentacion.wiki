@@ -21,13 +21,12 @@ Al enviar el formulario, el sistema verifica que el correo no esté ya registrad
 
 | ID | Criterio |
 |----|---------|
-| CA1 | El sistema debe validar que el correo electrónico tenga un formato válido. |
+| CA1 | El sistema debe validar que el correo electrónico tenga un formato válido(que contenga "@" y un dominio completo). |
 | CA2 | La contraseña debe tener mínimo 8 caracteres para ser aceptada. |
-| CA3 | La contraseña y su confirmación deben coincidir. |
-| CA4 | Si el correo ya está registrado, el sistema debe mostrar un mensaje de error. |
-| CA5 | Todos los campos del formulario son obligatorios. |
-| CA6 | Tras el registro exitoso, el sistema debe redirigir al usuario al inicio de sesión. |
-| CA7 | La contraseña debe almacenarse cifrada en la base de datos. |
+| CA3 | La contraseña y la confirmación de contraseña deben ser idénticas; si no coinciden, el sistema debe indicarlo claramente. |
+| CA4 | Si el correo ya está registrado, el sistema debe mostrar un mensaje de error específico indicando que ya existe una cuenta con ese correo. |
+| CA5 | Todos los campos del formulario son obligatorios; si alguno está vacío, el sistema no debe permitir el envío. |
+| CA6 | Tras el registro exitoso, el sistema debe mostrar un mensaje de confirmación y redirigir al usuario a la página de inicio de sesión. |
 
 ---
 
@@ -38,22 +37,26 @@ Al enviar el formulario, el sistema verifica que el correo no esté ya registrad
 **Para:** acceder a mi cuenta y utilizar todas las funciones disponibles para clientes  
 
 ### Descripción detallada
-El usuario que ya tiene una cuenta llega al sitio y hace clic en "Iniciar sesión" en el menú. El sistema muestra un formulario con dos campos: correo electrónico y contraseña.
+El usuario que ya tiene una cuenta llega al sitio y hace clic en "Iniciar sesión" en el menú. 
 
-El usuario ingresa sus credenciales y hace clic en el botón de ingreso. El sistema verifica que el correo exista y que la contraseña corresponda a ese correo.
+El sistema muestra un formulario con dos campos: correo electrónico y contraseña. 
 
-Si las credenciales son correctas, el sistema inicia la sesión y redirige al usuario a la página principal.
+El usuario ingresa sus credenciales y hace clic en el botón de ingreso. 
+
+El sistema verifica que el correo exista y que la contraseña corresponda a ese correo.
+
+Si las credenciales son correctas, el sistema inicia la sesión y redirige al usuario a la página principal, donde ahora puede ver su nombre en el menú, acceder al carrito, a sus pedidos y a las recomendaciones personalizadas.
 
 ### Criterios de aceptación
 
 | ID | Criterio |
 |----|---------|
-| CA1 | El sistema debe verificar las credenciales contra la base de datos. |
-| CA2 | Si las credenciales son correctas, el sistema inicia la sesión. |
-| CA3 | Si son incorrectas, debe mostrarse un mensaje de error genérico. |
-| CA4 | El usuario autenticado debe ver su nombre en el menú de navegación. |
-| CA5 | El sistema debe mantener la sesión activa durante la navegación. |
-| CA6 | Debe existir el enlace "¿Olvidaste tu contraseña?". |
+| CA1 | El sistema debe verificar las credenciales contra la base de datos de usuarios registrados.|
+| CA2 | Si el correo y la contraseña son correctos, el sistema debe iniciar la sesión y redirigir al usuario a la página principal. |
+| CA3 | Si las credenciales son incorrectas, el sistema debe mostrar un mensaje de error genérico sin especificar cuál dato es incorrecto (por razones de seguridad).|
+| CA4 | El usuario autenticado debe poder ver su nombre en el menú de navegación como indicación visual de que ha iniciado sesión correctamente. |
+| CA5 | El sistema debe mantener la sesión activa mientras el usuario navega por el sitio, sin pedirle que inicie sesión nuevamente en cada página. |
+| CA6 | El enlace "¿Olvidaste tu contraseña?" debe estar visible en la página de inicio de sesión. |
 
 ---
 
