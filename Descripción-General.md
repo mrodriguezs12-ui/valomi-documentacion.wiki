@@ -8,7 +8,7 @@
 | Milton Jovanni Rodriguez Silva | mrodriguezs12@ucentral.edu.co | Desarrollador |
 | Giovanny Alexander Briceños Riveros | vinni9@gmail.com | Supervisor |
 
-¿Qué es el sistema?
+## ¿Qué es el sistema?
 
 El Aplicativo Web Inteligente para Recomendación y Venta de Muebles es una plataforma de comercio electrónico diseñada específicamente para el sector mueblero. Se trata de un sistema web accesible desde cualquier navegador moderno, que permite a los usuarios explorar un catálogo digital de muebles, recibir sugerencias personalizadas de productos, agregar artículos a un carrito de compras y realizar pedidos en línea, todo dentro de una interfaz amigable y fácil de usar.
 El sistema combina funcionalidades típicas de una tienda en línea con un motor de recomendación basado en las preferencias y el comportamiento del usuario dentro de la plataforma, logrando así una experiencia de compra más personalizada e intuitiva.
