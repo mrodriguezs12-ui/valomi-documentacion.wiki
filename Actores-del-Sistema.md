@@ -1,6 +1,6 @@
 Los actores del sistema son los diferentes tipos de usuarios que interactúan con la plataforma. Cada actor tiene un conjunto específico de permisos y funcionalidades disponibles.
 
-##Usuario Visitante
+## Usuario Visitante
 
 Definición:
 
