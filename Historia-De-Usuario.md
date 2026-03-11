@@ -1,4 +1,4 @@
-# 4. Historias de Usuario
+Historias de Usuario
 
 Las historias de usuario describen las funcionalidades del sistema desde la perspectiva del usuario, explicando qué necesita hacer, por qué lo necesita y cuáles son los criterios que deben cumplirse para considerar que la funcionalidad está completa.
 
