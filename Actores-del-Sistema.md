@@ -40,11 +40,10 @@ El cliente tiene un perfil almacenado en el sistema con su nombre, correo, contr
 Qué puede hacer:
 
 - Iniciar sesión: El cliente puede ingresar al sistema con su correo y contraseña para acceder a su cuenta personal.
-- Recibir recomendaciones personalizadas: El sistema analiza las preferencias del cliente y su comportamiento de navegación para sugerir muebles relevantes. Las recomendaciones aparecen en secciones especiales del catálogo y en la página de detalle de cada producto.
 - Agregar productos al carrito: El cliente puede seleccionar un mueble y agregarlo a su carrito de compras para posteriormente confirmar el pedido.
 - Realizar pedidos: Una vez que el cliente tiene productos en su carrito, puede proceder a realizar el pedido completando el proceso de compra.
 - Ver historial de compras: El cliente tiene acceso a un registro completo de todos los pedidos que ha realizado anteriormente, con fecha, detalle de productos y estado del pedido.
-- Gestionar su perfil: El cliente puede actualizar su información personal, cambiar su contraseña y configurar sus preferencias dentro del sistema.
+- Gestionar su perfil: El cliente puede actualizar su información personal, cambiar su contraseña.
 - Navegar por el catálogo: Al igual que el visitante, el cliente puede explorar el catálogo completo con filtros y búsqueda.
 
 
