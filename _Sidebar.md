@@ -1,7 +1,7 @@
 ## 📋 Documentación del Proyecto
 
 ### Descripción General
-- [Introducción](1. Introducción)
+- [Introducción](1.-Introducción)
 - [Planteamiento del Problema](Planteamiento-del-Problema)
 - [Justificación](Justificación)
 
