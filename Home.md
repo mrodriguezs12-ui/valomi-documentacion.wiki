@@ -1,7 +1,7 @@
 # 📋 Aplicativo Web Inteligente — Muebles Valomi
 
 > *"Cada Detalle Importa"*  
-> Bogotá, Colombia — Envíos a todo el país
+
 
 ---
 
