@@ -60,3 +60,7 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | Meta 4 — Secciones técnicas 10 a 14 | ⏳ Pendiente |
 | Meta 5 — Stack tecnológico justificado | ⏳ Pendiente |
 | Meta 6 — Documento completo y pulido | ⏳ Pendiente |
+
+
+
+*Siguiente sección: [01. Introducción](01.-Introducción)*
