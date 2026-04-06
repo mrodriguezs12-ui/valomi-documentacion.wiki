@@ -19,7 +19,7 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | Milton Jovanni Rodríguez Silva | Desarrollador  |
 
 **Institución:** Universidad Central — Bogotá, Colombia  
-**Año:** 2025
+**Año:** 2025-2026
 
 ---
 
