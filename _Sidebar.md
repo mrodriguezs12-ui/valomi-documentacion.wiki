@@ -1,7 +1,7 @@
 ## 📋 Muebles Valomi — Wiki
 
 ### Inicio
-- [🏠 Home](Home)
+- [Home](Home)
 
 ### Descripción General
 - [Introducción](1.-Introducción)
