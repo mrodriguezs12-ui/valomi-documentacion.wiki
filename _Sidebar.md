@@ -4,19 +4,19 @@
 - [Home](Home)
 
 ### Descripción General
-- [Introducción](1.-Introducción)
-- [Planteamiento del problema](2.-Planteamiento-del-problema)
-- [Justificación](3.-Justificación)
+- [Introducción](01.-Introducción)
+- [Planteamiento del problema](02.-Planteamiento-del-problema)
+- [Justificación](03.-Justificación)
 
 ### Investigación
-- [Estado del arte](4.-Estado-del-arte)
-- [Marco teórico](5.-Marco-teórico)
+- [Estado del arte](04.-Estado-del-arte)
+- [Marco teórico](05.-Marco-teórico)
 
 ### Análisis
-- [Objetivos](6.-Objetivos)
-- [Alcance y Limitaciones](7.-Alcance-y-Limitaciones)
-- [Actores del Sistema](8.-Actores-del-Sistema)
-- [Historias de Usuario](9.-Historias-de-Usuario)
+- [Objetivos](06.-Objetivos)
+- [Alcance y Limitaciones](07.-Alcance-y-Limitaciones)
+- [Actores del Sistema](08.-Actores-del-Sistema)
+- [Historias de Usuario](09.-Historias-de-Usuario)
 - [Casos de Uso](10.-Casos-de-Uso)
 - [Requerimientos del Sistema](11.-Requerimientos-del-Sistema)
 
