@@ -4,7 +4,7 @@
 - [Home](Home)
 
 ### Descripción General
-- [Introducción](01.-Introducción)
+- [01.Introducción](01.-Introducción)
 - [Planteamiento del problema](02.-Planteamiento-del-problema)
 - [Justificación](03.-Justificación)
 
