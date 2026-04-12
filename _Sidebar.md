@@ -17,7 +17,6 @@
 - [07.Alcance y Limitaciones](07.-Alcance-y-Limitaciones)
 - [08.Actores del Sistema](08.-Actores-del-Sistema)
 - [09.Historias de Usuario](09.-Historias-de-Usuario)
-- [10.Casos de Uso](10.-Casos-de-Uso)
 - [Requerimientos del Sistema](11.-Requerimientos-del-Sistema)
 
 ### Diseño y Arquitectura
