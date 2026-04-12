@@ -4,25 +4,25 @@
 - [Home](Home)
 
 ### Descripción General
-- [01.Introducción](01.-Introducción)
-- [02.Planteamiento del problema](02.-Planteamiento-del-problema)
-- [03.Justificación](03.-Justificación)
+- [01. Introducción](01.-Introducción)
+- [02. Planteamiento del problema](02.-Planteamiento-del-problema)
+- [03. Justificación](03.-Justificación)
 
 ### Investigación
-- [04.Estado del arte](04.-Estado-del-arte)
-- [05.Marco teórico](05.-Marco-teórico)
+- [04. Estado del arte](04.-Estado-del-arte)
+- [05. Marco teórico](05.-Marco-teórico)
 
 ### Análisis
-- [06.Objetivos](06.-Objetivos)
-- [07.Alcance y Limitaciones](07.-Alcance-y-Limitaciones)
-- [08.Actores del Sistema](08.-Actores-del-Sistema)
-- [09.Historias de Usuario](09.-Historias-de-Usuario)
-- [10Requerimientos del Sistema](10.-Requerimientos-del-Sistema)
+- [06. Objetivos](06.-Objetivos)
+- [07. Alcance y Limitaciones](07.-Alcance-y-Limitaciones)
+- [08. Actores del Sistema](08.-Actores-del-Sistema)
+- [09. Historias de Usuario](09.-Historias-de-Usuario)
+- [10. Requerimientos del Sistema](10.-Requerimientos-del-Sistema)
 
 ### Diseño y Arquitectura
-- [11.Arquitectura del Sistema](11.-Arquitectura-del-Sistema)
-- [12.Stack Tecnológico](12.-Stack-Tecnológico)
-- [Diseño por Módulos](14.-Diseño-por-Módulos)
+- [11. Arquitectura del Sistema](11.-Arquitectura-del-Sistema)
+- [12. Stack Tecnológico](12.-Stack-Tecnológico)
+- [13. Diseño por Módulos](13.-Diseño-por-Módulos)
 - [Modelo de Base de Datos](15.-Modelo-de-Base-de-Datos)
 - [Diseño UX‑UI](16.-Diseño-UX‑UI)
 
