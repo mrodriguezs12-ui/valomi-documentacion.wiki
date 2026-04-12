@@ -17,10 +17,10 @@
 - [07.Alcance y Limitaciones](07.-Alcance-y-Limitaciones)
 - [08.Actores del Sistema](08.-Actores-del-Sistema)
 - [09.Historias de Usuario](09.-Historias-de-Usuario)
-- [Requerimientos del Sistema](11.-Requerimientos-del-Sistema)
+- [10Requerimientos del Sistema](10.-Requerimientos-del-Sistema)
 
 ### Diseño y Arquitectura
-- [Arquitectura del Sistema](12.-Arquitectura-del-Sistema)
+- [11Arquitectura del Sistema](11.-Arquitectura-del-Sistema)
 - [Stack Tecnológico](13.-Stack-Tecnológico)
 - [Diseño por Módulos](14.-Diseño-por-Módulos)
 - [Modelo de Base de Datos](15.-Modelo-de-Base-de-Datos)
