@@ -20,8 +20,8 @@
 - [10Requerimientos del Sistema](10.-Requerimientos-del-Sistema)
 
 ### Diseño y Arquitectura
-- [11Arquitectura del Sistema](11.-Arquitectura-del-Sistema)
-- [Stack Tecnológico](13.-Stack-Tecnológico)
+- [11.Arquitectura del Sistema](11.-Arquitectura-del-Sistema)
+- [12.Stack Tecnológico](12.-Stack-Tecnológico)
 - [Diseño por Módulos](14.-Diseño-por-Módulos)
 - [Modelo de Base de Datos](15.-Modelo-de-Base-de-Datos)
 - [Diseño UX‑UI](16.-Diseño-UX‑UI)
