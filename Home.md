@@ -34,8 +34,8 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | 6 | [Objetivos](6.-Objetivos) | ✅ Completa |
 | 7 | [Alcance y Limitaciones](7.-Alcance-y-Limitaciones) | ✅ Completa |
 | 8 | [Actores del Sistema](8.-Actores-del-Sistema) | ✅ Completa |
-| 9 | [Historias de Usuario](9.-Historias-de-Usuario) | ✅ Completa |
-| 10 | [Casos de Uso](10.-Casos-de-Uso) | ✅ Completa |
+| 9 | [Historias de Usuario](9.-Historias-de-Usuario) | ✅ Completa |  
+
 | 11 | [Requerimientos del Sistema](11.-Requerimientos-del-Sistema) | ✅ Completa |
 | 12 | [Arquitectura del Sistema](12.-Arquitectura-del-Sistema) | ⏳ Pendiente |
 | 13 | [Stack Tecnológico](13.-Stack-Tecnológico) | ⏳ Pendiente |
