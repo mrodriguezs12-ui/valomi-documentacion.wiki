@@ -35,17 +35,17 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | 7 | [Alcance y Limitaciones](7.-Alcance-y-Limitaciones) | ✅ Completa |
 | 8 | [Actores del Sistema](8.-Actores-del-Sistema) | ✅ Completa |
 | 9 | [Historias de Usuario](9.-Historias-de-Usuario) | ✅ Completa |
-| 11 | [Requerimientos del Sistema](11.-Requerimientos-del-Sistema) | ✅ Completa |
-| 12 | [Arquitectura del Sistema](12.-Arquitectura-del-Sistema) | ⏳ Pendiente |
-| 13 | [Stack Tecnológico](13.-Stack-Tecnológico) | ⏳ Pendiente |
-| 14 | [Diseño por Módulos](14.-Diseño-por-Módulos) | ⏳ Pendiente |
-| 15 | [Modelo de Base de Datos](15.-Modelo-de-Base-de-Datos) | ⏳ Pendiente |
-| 16 | [Diseño UX/UI](16.-Diseño-UX-UI) | ⏳ Pendiente |
-| 17 | [Metodología Scrum](17.-Metodología-Scrum) | ⏳ Pendiente |
-| 18 | [Plan de Pruebas](18.-Plan-de-Pruebas) | ⏳ Pendiente |
-| 19 | [Resultados Esperados](19.-Resultados-Esperados) | ⏳ Pendiente |
-| 20 | [Conclusiones](20.-Conclusiones) | ⏳ Pendiente |
-| 21 | [Bibliografía](21.-Bibliografía) | ⏳ Pendiente |
+| 10 | [Requerimientos del Sistema](11.-Requerimientos-del-Sistema) | ✅ Completa |
+| 11 | [Arquitectura del Sistema](12.-Arquitectura-del-Sistema) | ⏳ Pendiente |
+| 12 | [Stack Tecnológico](13.-Stack-Tecnológico) | ⏳ Pendiente |
+| 13 | [Diseño por Módulos](14.-Diseño-por-Módulos) | ⏳ Pendiente |
+| 14 | [Modelo de Base de Datos](15.-Modelo-de-Base-de-Datos) | ⏳ Pendiente |
+| 15 | [Diseño UX/UI](16.-Diseño-UX-UI) | ⏳ Pendiente |
+| 16 | [Metodología Scrum](17.-Metodología-Scrum) | ⏳ Pendiente |
+| 17 | [Plan de Pruebas](18.-Plan-de-Pruebas) | ⏳ Pendiente |
+| 18 | [Resultados Esperados](19.-Resultados-Esperados) | ⏳ Pendiente |
+| 19 | [Conclusiones](20.-Conclusiones) | ⏳ Pendiente |
+| 20 | [Bibliografía](21.-Bibliografía) | ⏳ Pendiente |
 
 ---
 
