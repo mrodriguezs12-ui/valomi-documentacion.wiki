@@ -36,11 +36,11 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | 8 | [Actores del Sistema](8.-Actores-del-Sistema) | ✅ Completa |
 | 9 | [Historias de Usuario](9.-Historias-de-Usuario) | ✅ Completa |
 | 10 | [Requerimientos del Sistema](10.-Requerimientos-del-Sistema) | ✅ Completa |
-| 11 | [Arquitectura del Sistema](11.-Arquitectura-del-Sistema) | ⏳ Pendiente |
-| 12 | [Stack Tecnológico](12.-Stack-Tecnológico) | ⏳ Pendiente |
-| 13 | [Diseño por Módulos](13.-Diseño-por-Módulos) | ⏳ Pendiente |
-| 14 | [Modelo de Base de Datos](14.-Modelo-de-Base-de-Datos) | ⏳ Pendiente |
-| 15 | [Diseño UX/UI](15.-Diseño-UX-UI) | ⏳ Pendiente |
+| 11 | [Arquitectura del Sistema](11.-Arquitectura-del-Sistema) | ✅ Completa |
+| 12 | [Stack Tecnológico](12.-Stack-Tecnológico) | ✅ Completa |
+| 13 | [Diseño por Módulos](13.-Diseño-por-Módulos) | ✅ Completa |
+| 14 | [Modelo de Base de Datos](14.-Modelo-de-Base-de-Datos) | ✅ Completa |
+| 15 | [Diseño UX/UI](15.-Diseño-UX-UI) | ✅ Completa |
 | 16 | [Metodología Scrum](16.-Metodología-Scrum) | ⏳ Pendiente |
 | 17 | [Plan de Pruebas](17.-Plan-de-Pruebas) | ⏳ Pendiente |
 | 18 | [Resultados Esperados](18.-Resultados-Esperados) | ⏳ Pendiente |
@@ -55,8 +55,8 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 |------|-------------|--------|
 | Meta 1 | Secciones 1 a 5 — Introducción, Problema, Justificación, Estado del arte, Marco teórico | ✅ Completa |
 | Meta 2 | Secciones 6 a 11 — Objetivos, Alcance, Actores, HU (20), Casos de uso, Requerimientos | ✅ Completa |
-| Meta 3 | Secciones 12 a 13 — Arquitectura del sistema + Stack tecnológico justificado | ⏳ Pendiente — requiere stack del programador |
-| Meta 4 | Secciones 14 a 16 — Módulos, Base de datos, Diseño UX/UI | ⏳ Pendiente |
+| Meta 3 | Secciones 12 a 13 — Arquitectura del sistema + Stack tecnológico justificado | ✅ Completa |
+| Meta 4 | Secciones 14 a 16 — Módulos, Base de datos, Diseño UX/UI | ✅ Completa|
 | Meta 5 | Secciones 17 a 18 — Metodología Scrum + Plan de pruebas | ⏳ Pendiente |
 | Meta 6 | Secciones 19 a 21 + documento final pulido | ⏳ Pendiente |
 
