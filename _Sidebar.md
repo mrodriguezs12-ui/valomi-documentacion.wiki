@@ -24,7 +24,7 @@
 - [12. Stack Tecnológico](12.-Stack-Tecnológico)
 - [13. Diseño por Módulos](13.-Diseño-por-Módulos)
 - [14. Modelo de Base de Datos](14.-Modelo-de-Base-de-Datos)
-- [Diseño UX‑UI](16.-Diseño-UX‑UI)
+- [16. Diseño UX‑UI](16.-Diseño-UX‑UI)
 
 ### Desarrollo
 - [Metodología Scrum](17.-Metodología-Scrum)
