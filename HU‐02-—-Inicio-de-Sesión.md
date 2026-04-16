@@ -1,9 +1,4 @@
-# HU-02 — Inicio de Sesión
- 
-> **Muebles Valomi** · Cada Detalle Importa · Bogotá, Colombia · 2026
- 
----
- 
+
 ## 1. Identificación
  
 | Campo | Valor |
@@ -169,4 +164,3 @@
  
 ---
  
-*Muebles Valomi — Cada Detalle Importa — Stack: Angular 17+ · Quarkus 3 · PostgreSQL 18*
