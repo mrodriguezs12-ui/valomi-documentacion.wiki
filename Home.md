@@ -26,14 +26,14 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 
 | # | Sección | Estado |
 |---|---------|--------|
-| 1 | [Introducción](1.-Introducción) | ✅ Completa |
-| 2 | [Planteamiento del problema](2.-Planteamiento-del-problema) | ✅ Completa |
-| 3 | [Justificación](3.-Justificación) | ✅ Completa |
-| 4 | [Estado del arte](4.-Estado-del-arte) | ✅ Completa |
-| 5 | [Marco teórico](5.-Marco-teórico) | ✅ Completa |
-| 6 | [Objetivos](6.-Objetivos) | ✅ Completa |
-| 7 | [Alcance y Limitaciones](7.-Alcance-y-Limitaciones) | ✅ Completa |
-| 8 | [Actores del Sistema](8.-Actores-del-Sistema) | ✅ Completa |
+| 1 | [Introducción](01.-Introducción) | ✅ Completa |
+| 2 | [Planteamiento del problema](02.-Planteamiento-del-problema) | ✅ Completa |
+| 3 | [Justificación](03.-Justificación) | ✅ Completa |
+| 4 | [Estado del arte](04.-Estado-del-arte) | ✅ Completa |
+| 5 | [Marco teórico](05.-Marco-teórico) | ✅ Completa |
+| 6 | [Objetivos](06.-Objetivos) | ✅ Completa |
+| 7 | [Alcance y Limitaciones](07.-Alcance-y-Limitaciones) | ✅ Completa |
+| 8 | [Actores del Sistema](08.-Actores-del-Sistema) | ✅ Completa |
 | 9 | [Historias de Usuario](09.-Historias-de-Usuario) | ✅ Completa |  
 | 10 | [Requerimientos del Sistema](10.-Requerimientos-del-Sistema) | ✅ Completa |
 | 11 | [Arquitectura del Sistema](11.-Arquitectura-del-Sistema) | ✅ Completa |
