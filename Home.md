@@ -60,7 +60,9 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | Meta 5 | Secciones 17 a 18 — Metodología Scrum + Plan de pruebas | ⏳ Pendiente |
 | Meta 6 | Secciones 19 a 21 + documento final pulido | ⏳ Pendiente |
 
-| | |
+---
+
+
 |---|---|
 | **Siguiente Seccion** | [01. Introducción →](01.-Introducción) |
 
