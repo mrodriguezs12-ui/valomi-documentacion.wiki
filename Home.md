@@ -60,7 +60,13 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | Meta 5 | Secciones 17 a 18 — Metodología Scrum + Plan de pruebas | ⏳ Pendiente |
 | Meta 6 | Secciones 19 a 21 + documento final pulido | ⏳ Pendiente |
 
----
+| | |
+|---|---|
+| **Siguiente Seccion** | [01. Introducción →](01.-Introducción) |
+
+
 
 | | |
-| **Siguiente Seccion** | [01. Introducción →](01.-Introducción) |
+|---|---|
+| **Historia anterior** | [← HU-01 — Registro de Usuario](HU-01) |
+| **Historia siguiente** | [HU-03 — xplorar Catálogo con Filtros →](HU-03) |
