@@ -71,4 +71,3 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | **Historia anterior** | [← HU-01 — Registro de Usuario](HU-01) |
 |---|---|
 | **Historia siguiente** | [HU-03 — xplorar Catálogo con Filtros →](HU-03) |
-|---|---|
