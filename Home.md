@@ -49,19 +49,6 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 
 ---
 
-## Estado del proyecto
-
-| Meta | Descripción | Estado |
-|------|-------------|--------|
-| Meta 1 | Secciones 1 a 5 — Introducción, Problema, Justificación, Estado del arte, Marco teórico | ✅ Completa |
-| Meta 2 | Secciones 6 a 11 — Objetivos, Alcance, Actores, HU (20), Casos de uso, Requerimientos | ✅ Completa |
-| Meta 3 | Secciones 12 a 13 — Arquitectura del sistema + Stack tecnológico justificado | ✅ Completa |
-| Meta 4 | Secciones 14 a 16 — Módulos, Base de datos, Diseño UX/UI | ✅ Completa|
-| Meta 5 | Secciones 17 a 18 — Metodología Scrum + Plan de pruebas | ⏳ Pendiente |
-| Meta 6 | Secciones 19 a 21 + documento final pulido | ⏳ Pendiente |
-
----
-
 | **Siguiente Seccion** | [01. Introducción →](01.-Introducción) |
 |---|---|
 
