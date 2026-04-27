@@ -63,5 +63,4 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 ---
 
 | | |
-|---|---|
 | **Siguiente Seccion** | [01. Introducción →](01.-Introducción) |
