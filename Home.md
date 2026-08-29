@@ -42,10 +42,11 @@ Diseño y desarrollo de un aplicativo web inteligente para la recomendación, co
 | 14 | [Modelo de Base de Datos](14.-Modelo-de-Base-de-Datos) | ✅ Completa |
 | 15 | [Diseño UX/UI](15.-Diseño-UX-UI) | ✅ Completa |
 | 16 | [Metodología Scrum](16.-Metodología-Scrum) | ⏳ Pendiente |
-| 17 | [Plan de Pruebas](17.-Plan-de-Pruebas) | ⏳ Pendiente |
-| 18 | [Resultados Esperados](18.-Resultados-Esperados) | ⏳ Pendiente |
-| 19 | [Conclusiones](19.-Conclusiones) | ⏳ Pendiente |
-| 20 | [Bibliografía](20.-Bibliografía) | ⏳ Pendiente |
+| 17 | [Codificación Historias de Usuario) | ⏳ Pendiente |
+| 18 | [Plan de Pruebas](17.-Plan-de-Pruebas) | ⏳ Pendiente |
+| 19 | [Resultados Esperados](18.-Resultados-Esperados) | ⏳ Pendiente |
+| 20 | [Conclusiones](19.-Conclusiones) | ⏳ Pendiente |
+| 21 | [Bibliografía](20.-Bibliografía) | ⏳ Pendiente |
 
 ---
 
