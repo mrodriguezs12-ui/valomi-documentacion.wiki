@@ -37,7 +37,7 @@
 - [18. Métricas del Proyecto](18.-Métricas-del-Proyecto)
 
 <details>
-<summary><b>Historias de Usuario (29)</b></summary>
+<summary><b>Historias de Usuario (31)</b></summary>
 
 - [HU-01 — Registro de Usuario](HU-01)
 - [HU-02 — Inicio de Sesión](HU-02)
@@ -68,11 +68,13 @@
 - [HU-27 — Compra y Servicios sin Cuenta (Modo Invitado)](HU-27)
 - [HU-28 — Rastrear Pedido (Seguimiento Público)](HU-28)
 - [HU-29 — Paginación del Catálogo y Filtro de Precio por Slider](HU-29)
+- [HU-30 — Cambiar la Contraseña desde la Cuenta](HU-30)
+- [HU-31 — Ver y Cerrar las Sesiones Abiertas](HU-31)
 
 </details>
 
 <details>
-<summary><b>Sprints (26)</b></summary>
+<summary><b>Sprints (30)</b></summary>
 
 - [Sprint 01 · 22 sep – 3 oct 2025](Sprint-01)
 - [Sprint 02 · 6 oct – 17 oct 2025](Sprint-02)
@@ -100,6 +102,10 @@
 - [Sprint 24 · 10 ago – 21 ago 2026](Sprint-24)
 - [Sprint 25 · 24 ago – 4 sep 2026](Sprint-25)
 - [Sprint 26 · 7 sep – 18 sep 2026](Sprint-26)
+- [Sprint 27 · 21 sep – 2 oct 2026](Sprint-27)
+- [Sprint 28 · 5 oct – 16 oct 2026](Sprint-28)
+- [Sprint 29 · 19 oct – 30 oct 2026](Sprint-29)
+- [Sprint 30 · 2 nov – 13 nov 2026 (en curso)](Sprint-30)
 
 </details>
 

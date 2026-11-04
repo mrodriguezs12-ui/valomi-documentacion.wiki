@@ -92,5 +92,5 @@ Se demostró la compra en 4 clics con datos recordados, la ficha en ventana sobr
 | | |
 |---|---|
 | **Sprint anterior** | [← Sprint 25](Sprint-25) |
-| **Sprint siguiente** | [18. Métricas del Proyecto →](18.-Métricas-del-Proyecto) |
+| **Sprint siguiente** | [Sprint 27 →](Sprint-27) |
 | **Índices** | [16. Metodología Scrum](16.-Metodología-Scrum) · [17. Product Backlog](17.-Product-Backlog) · [18. Métricas](18.-Métricas-del-Proyecto) |
