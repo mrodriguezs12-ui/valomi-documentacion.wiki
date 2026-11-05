@@ -38,7 +38,7 @@ Diseño, desarrollo y puesta en producción de un aplicativo web inteligente par
 | 2 | [Planteamiento del problema](02.-Planteamiento-del-problema) | ✅ Completa |
 | 3 | [Justificación](03.-Justificación) | ✅ Completa |
 | 4 | [Estado del arte](04.-Estado-del-arte) | ✅ Completa |
-| 5 | [Marco teórico](05.-Marco-teórico) | ✅ Completa |
+| 5 | [Marco teórico, legal y ambiental](05.-Marco-teórico) | ✅ Completa |
 | 6 | [Objetivos](06.-Objetivos) | ✅ Completa |
 | 7 | [Alcance y Limitaciones](07.-Alcance-y-Limitaciones) | ✅ Completa |
 | 8 | [Actores del Sistema](08.-Actores-del-Sistema) | ✅ Completa |
@@ -52,7 +52,7 @@ Diseño, desarrollo y puesta en producción de un aplicativo web inteligente par
 | 16 | [Metodología Scrum](16.-Metodología-Scrum) | ✅ Completa |
 | 17 | [Product Backlog](17.-Product-Backlog) | ✅ Completa |
 | 18 | [Métricas del Proyecto](18.-Métricas-del-Proyecto) | ✅ Completa |
-| 19 | Plan de Pruebas | ⏳ Pendiente |
+| 19 | [Plan de Pruebas](19.-Plan-de-Pruebas) | 🔧 En curso (Módulo 01 probado) |
 | 20 | Resultados | ⏳ Pendiente |
 | 21 | Conclusiones | ⏳ Pendiente |
 | 22 | Bibliografía | ⏳ Pendiente |

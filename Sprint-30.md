@@ -28,7 +28,7 @@
 | MEJ-32 | Correo al negocio por cada pedido, personalizado, refacción y cancelación del cliente — arrastrado | #9 | Mejora | 2 | Milton Rodríguez | ✅ Completado (publicado 4-nov) |
 | MEJ-33 | Ciudad obligatoria al pagar + «Envío no incluido» en ficha, carrito, pago, confirmación y correo — arrastrado | #10 | Mejora | 2 | Adrián Camaño | ✅ Completado (publicado 4-nov) |
 | MEJ-43 | Precio opcional al editar un producto (sin precio = «Precio a cotizar») + aviso de pago destacado en dorado | Urgente del Product Owner | Mejora | 2 | Milton Rodríguez | ✅ Completado (publicado 4-nov) |
-| MEJ-34 | Página «Términos, envíos y garantía» (Ley 1480) — arrastrado | #11 | Mejora | 3 | Milton Rodríguez | ⏳ Por hacer — espera los datos del negocio |
+| MEJ-34 | Página «Términos, envíos y garantía» (Ley 1480) — arrastrado | #11 | Mejora | 3 | Milton Rodríguez | 🔧 Hecho en local, falta publicar |
 | MEJ-35 | Instrucciones después de comprar + «Confirmar pedido» + correo al pasar a «enviado» — arrastrado | #12 | Mejora | 3 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-36 | Carrito del invitado con precios al día — arrastrado | #14 | Mejora | 2 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-37 | Evitar pedidos duplicados cuando el servidor tarda — arrastrado | #15 | Mejora | 3 | Milton Rodríguez | ⏳ Por hacer |
@@ -37,7 +37,7 @@
 | MEJ-40 | Imagen al compartir y dirección canónica por página — arrastrado | #19 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-41 | Círculos de color con nombres compuestos — arrastrado | #20 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-42 | Detalles visuales menores — arrastrado | #21 | Mejora | 2 | Milton Rodríguez | ⏳ Por hacer |
-| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | ⏸️ En pausa por decisión del Product Owner (4-nov) |
+| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | 🔧 En curso — Módulo 01 probado y Word APA 7 generado (5-nov) |
 
 ## 👥 Tareas y responsables
 
@@ -55,7 +55,9 @@
 - **4-nov:** el Product Owner aprobó MEJ-33. Se comprobó que no hacía falta cambiar la base de datos: todo pedido, incluido Personalizar, se confirma en la página de pago. Pidió revisar a fondo la ciudad: en rojo con su mensaje y sin avanzar hasta escribirla. Se probó con un cliente con cuenta (la ciudad sale del perfil) y en el panel.
 - **4-nov:** el Product Owner reportó que el panel exigía «precio mayor que cero» y chocaba con «si no tiene precio, se cotiza por WhatsApp». Se hizo MEJ-43 (sin texto de ayuda, a pedido suyo) junto con el aviso de pago destacado. DOC-04 queda en pausa.
 - **4-nov:** publicados backend `a02c525` y frontend `c637de2` (este lote incluye MEJ-32, MEJ-33 y MEJ-43). Para subir la tienda, el Product Owner inició sesión en GitHub desde su computador.
-- **Impedimento:** MEJ-34 sigue esperando los datos de garantía, tiempos y anticipo.
+- **4-nov:** el Product Owner entregó los datos del negocio (abono del 50 %, entrega en Bogotá de 1 a 15 días hábiles, revisión en la entrega, garantía de 1 año y de 6 meses en refacciones) y se hizo MEJ-34 en local. Propuso una ruleta de descuento en el envío: se hará como sorpresa en la entrega, sin anunciarla en la web, mientras confirma con Coljuegos si necesita permiso.
+- **4-nov:** se decidió mudar el sitio a un servidor propio (VPS) cuando termine el desarrollo.
+- **5-nov:** el Product Owner reactivó DOC-04 con el nombre «Pruebas». Se probó el Módulo 01 completo (HU-01, 02, 03, 30 y 31): 47 pruebas cumplidas con capturas en computador y celular, y 5 pendientes que requieren un correo real o el celular del equipo. Las pruebas encontraron 4 defectos reales en las páginas de acceso (registro que se quedaba cargando con un correo repetido, indicador de fortaleza que decía «Fuerte» con una contraseña débil, chulos dorados que no se veían y un mensaje de error frío); se corrigieron y se volvieron a probar. Se agregó la página «19. Plan de Pruebas», el marco legal y ambiental en «05», las preguntas orientadoras en «02», y se generó el documento Word completo con normas APA 7.
 
 ## 🎬 Sprint Review *(13-nov-2026)*
 

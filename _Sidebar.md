@@ -12,7 +12,7 @@
 ### Investigación
 
 - [04. Estado del arte](04.-Estado-del-arte)
-- [05. Marco teórico](05.-Marco-teórico)
+- [05. Marco teórico, legal y ambiental](05.-Marco-teórico)
 
 ### Análisis
 
@@ -111,7 +111,7 @@
 
 ### Resultados *(pendientes)*
 
-- 19. Plan de Pruebas
+- [19. Plan de Pruebas](19.-Plan-de-Pruebas)
 - 20. Resultados
 - 21. Conclusiones
 - 22. Bibliografía
