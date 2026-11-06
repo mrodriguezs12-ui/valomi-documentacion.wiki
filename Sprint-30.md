@@ -37,7 +37,7 @@
 | MEJ-40 | Imagen al compartir y dirección canónica por página — arrastrado | #19 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-41 | Círculos de color con nombres compuestos — arrastrado | #20 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-42 | Detalles visuales menores — arrastrado | #21 | Mejora | 2 | Milton Rodríguez | ⏳ Por hacer |
-| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | 🔧 En curso — Módulos 01 a 04 probados, Word APA 7 generado |
+| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | 🔧 En curso — Módulos 01 a 05 probados, Word APA 7 generado |
 
 ## 👥 Tareas y responsables
 
@@ -61,6 +61,7 @@
 - **5 y 6-nov:** se publicó en la wiki la documentación del Módulo 01 (GitHub rechazaba los archivos con «contrasena» en el nombre; se renombraron con «clave» y se subieron por partes). Se probó el Módulo 02 (HU-04 a HU-08 y HU-29): 48 pruebas cumplidas y 1 pendiente por falta de datos, usando datos temporales que luego se borraron. Aparecieron 3 defectos más (D-05: flecha del precio en el primer cambio de color; D-06: ficha vacía mientras carga; D-07: flecha invisible con «reducir movimiento»), corregidos y probados de nuevo.
 - **6-nov:** se probó el Módulo 03 (HU-09 a HU-12, HU-27 y HU-28): 65 pruebas cumplidas, con compras de una invitada ficticia y de la cuenta de prueba, correos leídos en un buzón simulado y pruebas de errores (falla del servidor, producto retirado, cantidades imposibles). Aparecieron 5 defectos (D-08: indicación del celular cortada; D-09: descripción vacía sin marcar en rojo; D-10: aviso incompleto al faltar ciudad y método de pago; D-11: centavos en el correo y la notificación del precio; D-12: una foto de refacción que no subía se perdía sin avisar), corregidos y probados de nuevo.
 - **6-nov:** se probó el Módulo 04 (HU-13 a HU-16): 31 pruebas cumplidas con pedidos en todos los estados, una segunda cuenta que intentó ver datos ajenos (siempre se le negó el acceso) y las notificaciones del cliente y del administrador. Aparecieron 3 defectos (D-13: «Mis favoritos» sin precio y contando visitas falsas; D-14: el personalizado a «$ 0» en el detalle del pedido; D-15: etapas cumplidas sin marcar), corregidos y probados de nuevo.
+- **6-nov:** se probó el Módulo 05 (HU-17 a HU-20, panel del administrador): 53 pruebas cumplidas con un administrador de prueba y un producto creado para la prueba. Aparecieron 7 defectos (D-16: una foto falsa se descartaba en silencio al editar; D-17: un color sin precio propio se quedaba con el precio viejo; D-18: flecha roja al pasar a «Precio a cotizar»; D-19: la lista decía «Producto eliminado» con un producto con ventas; D-20: el correo del invitado salía como su teléfono en reportes y CSV; D-21: los compradores invitados no aparecían en «quién lo compró»; D-22: un aviso del asistente seguía a la vista), corregidos y probados de nuevo. También se completó la prueba pendiente PR-06-10 y se corrigió información de la wiki (campo «estilo» y botón «Agotado» que ya no existen).
 
 ## 🎬 Sprint Review *(13-nov-2026)*
 
