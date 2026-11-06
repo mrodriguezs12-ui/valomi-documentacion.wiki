@@ -52,7 +52,7 @@ Diseño, desarrollo y puesta en producción de un aplicativo web inteligente par
 | 16 | [Metodología Scrum](16.-Metodología-Scrum) | ✅ Completa |
 | 17 | [Product Backlog](17.-Product-Backlog) | ✅ Completa |
 | 18 | [Métricas del Proyecto](18.-Métricas-del-Proyecto) | ✅ Completa |
-| 19 | [Plan de Pruebas](19.-Plan-de-Pruebas) | 🔧 En curso (Módulo 01 probado) |
+| 19 | [Plan de Pruebas](19.-Plan-de-Pruebas) | 🔧 En curso (Módulos 01 y 02 probados) |
 | 20 | Resultados | ⏳ Pendiente |
 | 21 | Conclusiones | ⏳ Pendiente |
 | 22 | Bibliografía | ⏳ Pendiente |
