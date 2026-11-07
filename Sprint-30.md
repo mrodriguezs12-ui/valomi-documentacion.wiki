@@ -37,7 +37,7 @@
 | MEJ-40 | Imagen al compartir y dirección canónica por página — arrastrado | #19 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-41 | Círculos de color con nombres compuestos — arrastrado | #20 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
 | MEJ-42 | Detalles visuales menores — arrastrado | #21 | Mejora | 2 | Milton Rodríguez | ⏳ Por hacer |
-| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | 🔧 En curso — Módulos 01 a 07 probados, Word APA 7 generado |
+| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | 🔧 En curso — los 8 módulos probados (321 pruebas), Word APA 7 generado; faltan 6 pruebas del equipo |
 
 ## 👥 Tareas y responsables
 
@@ -64,6 +64,7 @@
 - **6-nov:** se probó el Módulo 05 (HU-17 a HU-20, panel del administrador): 54 pruebas cumplidas con un administrador de prueba y un producto creado para la prueba. Aparecieron 7 defectos (D-16: una foto falsa se descartaba en silencio al editar; D-17: un color sin precio propio se quedaba con el precio viejo; D-18: flecha roja al pasar a «Precio a cotizar»; D-19: la lista decía «Producto eliminado» con un producto con ventas; D-20: el correo del invitado salía como su teléfono en reportes y CSV; D-21: los compradores invitados no aparecían en «quién lo compró»; D-22: un aviso del asistente seguía a la vista), corregidos y probados de nuevo. También se completó la prueba pendiente PR-06-10 y se corrigió información de la wiki (el campo «estilo» ya no existe). A pedido del Product Owner se agregó el botón «Agotado» en el panel: el producto sigue en el catálogo con su etiqueta, no se compra y sí se personaliza (PR-18-15).
 - **6-nov:** se probó el Módulo 06 (HU-21, refacciones): 20 pruebas cumplidas con la galería, solicitudes de invitada y de cliente con cuenta, el panel y Mis refacciones. Aparecieron 5 defectos (D-23: datos del formulario sin apellido y con «Bogotá» fijo; D-24: precio negativo guardado; D-25: el precio no se avisaba al cliente; D-26: correo del invitado como «—» en la lista; D-27: botón «+ Agregar refacción» confuso), corregidos y probados de nuevo. Se corrigió la documentación de los estados de la refacción.
 - **6-nov:** se probó el Módulo 07 (HU-22 a HU-25): 39 pruebas cumplidas y 1 pendiente del equipo (revisar el servicio que mantiene despierto el servidor). Un barrido automático de 115 páginas en 5 tamaños encontró un desborde (D-28); además se corrigieron el área táctil de 4 botones del celular (D-29) y los enlaces pegados del pie de Mi cuenta (D-30). Se midió que el servidor publicado responde en 0,34 s, pero a través de la tienda el cliente ve de 0,6 a 1,9 s por el alojamiento gratuito.
+- **7-nov:** se probó el Módulo 08 (HU-26, reseñas): 16 pruebas cumplidas. Se corrigió el plural del resumen de opiniones del inicio, que decía «opiniónes» (D-31). Con esto quedan probadas las 31 historias: 321 pruebas cumplidas, 6 pendientes del equipo (correo real, verificación en dos pasos y el servicio que mantiene despierto el servidor) y 31 fallas corregidas, todas sin publicar todavía.
 
 ## 🎬 Sprint Review *(13-nov-2026)*
 
