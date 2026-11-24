@@ -12,7 +12,7 @@ Diseño, desarrollo y puesta en producción de un aplicativo web inteligente par
 |---|---|
 | 🟢 **En producción** | **https://mueblesvalomi.netlify.app** — desde el 26 de junio de 2026 |
 | ✅ **31 / 31 historias de usuario** | Completas — ver [09. Historias de Usuario](09.-Historias-de-Usuario) |
-| 🔁 **30 sprints de 2 semanas** | 22-sep-2025 → 13-nov-2026 (el 30 en curso) · 343 puntos completados — ver [16. Metodología Scrum](16.-Metodología-Scrum) |
+| 🔁 **31 sprints de 2 semanas** | 22-sep-2025 → 27-nov-2026 (el 31 en curso) · 359 puntos completados — ver [16. Metodología Scrum](16.-Metodología-Scrum) |
 | ☁️ **Infraestructura** | Netlify (interfaz) · Render (servidor) · Neon (PostgreSQL) · Cloudinary (imágenes) |
 | 🔐 **Seguridad** | Sesión en cookie segura, verificación en dos pasos para administradores, protección de datos (Ley 1581 de 2012) |
 

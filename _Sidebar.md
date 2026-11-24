@@ -126,7 +126,7 @@
 
 ---
 
-### Sprints (30)
+### Sprints (31)
 
 <details>
 <summary><b>Fase de inicio</b> · S01–S14</summary>
@@ -173,12 +173,13 @@
 </details>
 
 <details>
-<summary><b>Release 3 · Confianza del cliente</b> · S27–S30</summary>
+<summary><b>Release 3 · Confianza del cliente</b> · S27–S31</summary>
 
 - [Sprint 27 · 21 sep – 2 oct 2026](Sprint-27)
 - [Sprint 28 · 5 – 16 oct 2026](Sprint-28)
 - [Sprint 29 · 19 – 30 oct 2026](Sprint-29)
 - [Sprint 30 · 2 – 13 nov 2026](Sprint-30)
+- [Sprint 31 · 16 – 27 nov 2026](Sprint-31)
 
 </details>
 

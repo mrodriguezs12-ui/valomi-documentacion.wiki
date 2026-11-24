@@ -1,4 +1,4 @@
-# Sprint 30 — 2 nov 2026 → 13 nov 2026 *(en curso)*
+# Sprint 30 — 2 nov 2026 → 13 nov 2026
 
 > **Release 3 — Operación comercial y confianza del cliente** · **Duración:** 2 semanas · **Capacidad:** Normal  
 > **Product Owner:** Milton Jovanni Rodríguez Silva · **Scrum Master:** Adrián Camaño Delgado · **Developers:** ambos
@@ -9,15 +9,15 @@
 
 **Terminar lo que da confianza al comprar (envío claro, avisos al negocio, términos y garantía) y dejar evidencia de que cada historia funciona.**
 
-## 📊 Resumen *(al 4-nov-2026)*
+## 📊 Resumen *(cierre, 13-nov-2026)*
 
 | Indicador | Valor |
 |---|---|
-| Puntos comprometidos | 30 (23 arrastrados del Sprint 29 + MEJ-43 + DOC-04) |
-| Puntos completados hasta hoy | **6** |
-| Puntos por hacer en el sprint | 24 |
-| Puntos completados acumulados | 343 de 369 en el backlog |
-| Puntos restantes del backlog | 26 (los 24 del sprint + MEJ-14) |
+| Puntos comprometidos | 35 (23 arrastrados del Sprint 29 + MEJ-43, DOC-04, MEJ-44 y MEJ-45, pedidos durante el sprint) |
+| Puntos completados | **19** (54 %) |
+| Puntos arrastrados al [Sprint 31](Sprint-31) | 16 (MEJ-35 a MEJ-42) |
+| Puntos completados acumulados | 356 de 374 en el backlog |
+| Puntos restantes del backlog | 18 (los 16 arrastrados + MEJ-14) |
 
 ---
 
@@ -28,16 +28,18 @@
 | MEJ-32 | Correo al negocio por cada pedido, personalizado, refacción y cancelación del cliente — arrastrado | #9 | Mejora | 2 | Milton Rodríguez | ✅ Completado (publicado 4-nov) |
 | MEJ-33 | Ciudad obligatoria al pagar + «Envío no incluido» en ficha, carrito, pago, confirmación y correo — arrastrado | #10 | Mejora | 2 | Adrián Camaño | ✅ Completado (publicado 4-nov) |
 | MEJ-43 | Precio opcional al editar un producto (sin precio = «Precio a cotizar») + aviso de pago destacado en dorado | Urgente del Product Owner | Mejora | 2 | Milton Rodríguez | ✅ Completado (publicado 4-nov) |
-| MEJ-34 | Página «Términos, envíos y garantía» (Ley 1480) — arrastrado | #11 | Mejora | 3 | Milton Rodríguez | 🔧 Hecho en local, falta publicar |
-| MEJ-35 | Instrucciones después de comprar + «Confirmar pedido» + correo al pasar a «enviado» — arrastrado | #12 | Mejora | 3 | Adrián Camaño | ⏳ Por hacer |
-| MEJ-36 | Carrito del invitado con precios al día — arrastrado | #14 | Mejora | 2 | Adrián Camaño | ⏳ Por hacer |
-| MEJ-37 | Evitar pedidos duplicados cuando el servidor tarda — arrastrado | #15 | Mejora | 3 | Milton Rodríguez | ⏳ Por hacer |
-| MEJ-38 | Filtro de presupuesto máximo o rango doble — arrastrado | #17 | Mejora | 2 | Adrián Camaño | ⏳ Por hacer — el Product Owner elige la opción |
-| MEJ-39 | Rastreo de refacciones de invitado — arrastrado | #18 | Mejora | 2 | Milton Rodríguez | ⏳ Por hacer |
-| MEJ-40 | Imagen al compartir y dirección canónica por página — arrastrado | #19 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
-| MEJ-41 | Círculos de color con nombres compuestos — arrastrado | #20 | Mejora | 1 | Adrián Camaño | ⏳ Por hacer |
-| MEJ-42 | Detalles visuales menores — arrastrado | #21 | Mejora | 2 | Milton Rodríguez | ⏳ Por hacer |
-| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | 🔧 En curso — los 8 módulos probados (338 pruebas), Word APA 7 generado; faltan 6 pruebas del equipo |
+| MEJ-34 | Página «Términos, envíos y garantía» (Ley 1480) — arrastrado | #11 | Mejora | 3 | Milton Rodríguez | ✅ Completado (publicado 7-nov) |
+| MEJ-35 | Instrucciones después de comprar + «Confirmar pedido» + correo al pasar a «enviado» — arrastrado | #12 | Mejora | 3 | Adrián Camaño | ➡️ Pasa al Sprint 31 |
+| MEJ-36 | Carrito del invitado con precios al día — arrastrado | #14 | Mejora | 2 | Adrián Camaño | ➡️ Pasa al Sprint 31 |
+| MEJ-37 | Evitar pedidos duplicados cuando el servidor tarda — arrastrado | #15 | Mejora | 3 | Milton Rodríguez | ➡️ Pasa al Sprint 31 |
+| MEJ-38 | Filtro de presupuesto máximo o rango doble — arrastrado | #17 | Mejora | 2 | Adrián Camaño | ➡️ Pasa al Sprint 31 — el Product Owner elige la opción |
+| MEJ-39 | Rastreo de refacciones de invitado — arrastrado | #18 | Mejora | 2 | Milton Rodríguez | ➡️ Pasa al Sprint 31 |
+| MEJ-40 | Imagen al compartir y dirección canónica por página — arrastrado | #19 | Mejora | 1 | Adrián Camaño | ➡️ Pasa al Sprint 31 |
+| MEJ-41 | Círculos de color con nombres compuestos — arrastrado | #20 | Mejora | 1 | Adrián Camaño | ➡️ Pasa al Sprint 31 |
+| MEJ-42 | Detalles visuales menores — arrastrado | #21 | Mejora | 2 | Milton Rodríguez | ➡️ Pasa al Sprint 31 |
+| DOC-04 | Evidencias de funcionamiento por historia (capturas en computador y celular) + documento Word completo del proyecto | Pedido del Product Owner | Documentación | 5 | Ambos | ✅ Completado — las 31 historias probadas (324 pruebas, 31 fallas corregidas) y Word APA 7 generado; las 6 pruebas que requieren correo real o el celular del equipo pasan a DOC-05 (Sprint 31) |
+| MEJ-44 | Botón «Agotado» en el panel: el producto sigue en el catálogo con su etiqueta, no se compra y sí se personaliza | Pedido del Product Owner (6-nov) | Mejora | 2 | Milton Rodríguez | ✅ Completado (publicado 7-nov) |
+| MEJ-45 | Una sola descripción por material, con saltos de línea, independiente de los colores | Pedido del Product Owner (7-nov) | Mejora | 3 | Milton Rodríguez | ✅ Completado (publicado 7-nov, migración ejecutada) |
 
 ## 👥 Tareas y responsables
 
@@ -47,10 +49,11 @@
 | MEJ-32 · MEJ-33 · MEJ-43 | Pruebas en local: invitado, cliente con cuenta y panel del administrador (con una cuenta de prueba temporal), correos con un servidor simulado, en celular, tablet, portátil con escala del 150 % y computador | el otro integrante |
 | MEJ-32 · MEJ-33 · MEJ-43 | Publicación (primero el servidor, después la tienda) y verificación en el sitio real | Milton Rodríguez |
 | DOC-04 | Piloto con el Módulo 01 (HU-01, 02, 03, 30, 31) antes de los otros 7 módulos | Ambos |
+| DOC-04 · MEJ-44 · MEJ-45 | Publicación del lote de correcciones (primero el servidor, después la tienda) y verificación en el sitio real | Milton Rodríguez |
 
 ---
 
-## 🗣️ Daily Scrum — resumen del sprint *(se completa durante el sprint)*
+## 🗣️ Daily Scrum — resumen del sprint
 
 - **4-nov:** el Product Owner aprobó MEJ-33. Se comprobó que no hacía falta cambiar la base de datos: todo pedido, incluido Personalizar, se confirma en la página de pago. Pidió revisar a fondo la ciudad: en rojo con su mensaje y sin avanzar hasta escribirla. Se probó con un cliente con cuenta (la ciudad sale del perfil) y en el panel.
 - **4-nov:** el Product Owner reportó que el panel exigía «precio mayor que cero» y chocaba con «si no tiene precio, se cotiza por WhatsApp». Se hizo MEJ-43 (sin texto de ayuda, a pedido suyo) junto con el aviso de pago destacado. DOC-04 queda en pausa.
@@ -66,30 +69,43 @@
 - **6-nov:** se probó el Módulo 07 (HU-22 a HU-25): 39 pruebas cumplidas y 1 pendiente del equipo (revisar el servicio que mantiene despierto el servidor). Un barrido automático de 115 páginas en 5 tamaños encontró un desborde (D-28); además se corrigieron el área táctil de 4 botones del celular (D-29) y los enlaces pegados del pie de Mi cuenta (D-30). Se midió que el servidor publicado responde en 0,34 s, pero a través de la tienda el cliente ve de 0,6 a 1,9 s por el alojamiento gratuito.
 - **7-nov:** se probó el Módulo 08 (HU-26, reseñas): 16 pruebas cumplidas. Se corrigió el plural del resumen de opiniones del inicio, que decía «opiniónes» (D-31). Con esto quedan probadas las 31 historias: 321 pruebas cumplidas, 6 pendientes del equipo (correo real, verificación en dos pasos y el servicio que mantiene despierto el servidor) y 31 fallas corregidas, todas sin publicar todavía.
 - **7-nov:** a pedido del Product Owner, **una sola descripción por material**: la descripción sale de las tarjetas de color a su propio bloque entre «Materiales» y «Colores», no cambia al reordenar los colores ni al elegir otro, y la ficha respeta los saltos de línea. Al publicar, de cada material queda solo la descripción de su color #1 y las de los demás colores se borran (con copia en el historial). 3 pruebas nuevas (PR-05-13, PR-18-16, PR-18-17); HU-05, HU-17 y HU-18 actualizadas.
-- **20-nov:** a pedido del Product Owner, **Registro**: Reportes y Estadísticas se unen en una sola página con periodo (Este mes, 3 y 6 meses, todo), tarjetas conectadas a los estados (Pedidos nuevos, En preparación, Entregados, Por cobrar / Cobrado), ventas de pedidos y de refacciones por fecha de entrega, más vendidos y lista por estado. Nuevos: **abonos** con fecha y hora en pedidos y refacciones, **fecha de entrega**, cálculos con la hora de Colombia, y el primer estado se llama «Recibido» para el cliente y «Pedido nuevo» en el panel. 14 pruebas nuevas (PR-20-12 a PR-20-25), dos de ellas baterías automáticas con 168 comprobaciones (servidor, panel y cliente) que encontraron y corrigieron D-32 a D-35; por decisión del Product Owner los abonos de lo cancelado no cuentan en «Cobrado»; HU-20 actualizada y notas en HU-13, 15, 21 y 28. Sin publicar.
+- **7-nov:** publicados backend `f846238` y frontend `b78561e` con las 31 correcciones, la página de términos, el botón «Agotado» y la descripción única. La migración de descripciones corrió una vez en producción. Del 8 al 13 de noviembre no hubo actividad registrada.
 
 ## 🎬 Sprint Review *(13-nov-2026)*
 
-Pendiente. Ya aceptado en producción el 4-nov:
-- ciudad obligatoria (en rojo con su mensaje si falta);
-- aviso «Envío no incluido» en la ficha, el carrito, el pago, la confirmación y el correo;
+Aceptado en producción el **4-nov**:
+- ciudad obligatoria (en rojo con su mensaje si falta) y aviso de envío en la confirmación y el correo;
 - correo al negocio por cada pedido, personalizado, refacción y cancelación;
 - precio opcional al editar un producto;
 - aviso «Sin cobros en línea» destacado en dorado.
 
+Aceptado en producción el **7-nov**:
+- página «Términos, envíos y garantía» enlazada desde la ficha, el pago, el inicio y Mi cuenta (MEJ-34). Por decisión del Product Owner, el aviso «Envío no incluido» salió de la ficha, el carrito y el pago: el detalle del envío vive en los términos;
+- las 31 fallas encontradas por las pruebas por historia (DOC-04), con las 31 historias probadas en computador y celular y el documento Word APA 7 generado desde la wiki;
+- botón «Agotado» (MEJ-44) y una sola descripción por material (MEJ-45).
+
+No se aceptaron MEJ-35 a MEJ-42: no se empezaron y pasan al Sprint 31. Las 6 pruebas pendientes del equipo (correo real, verificación en dos pasos y el servicio que mantiene despierto el servidor) quedan como DOC-05, a cargo del Product Owner.
+
 ## 🔁 Retrospectiva *(13-nov-2026)*
 
-Pendiente.
+| ✅ Qué funcionó | ⚠️ Qué mejorar | 🎯 Acción acordada |
+|---|---|---|
+| Probar cada historia con capturas encontró 31 fallas reales que ningún usuario había reportado. | MEJ-35 a MEJ-42 llevan dos sprints sin empezar porque los pedidos urgentes del Product Owner ocuparon el espacio. | Comprometer en el Sprint 31 solo lo arrastrado y lo que ya está hecho en local, y registrar cada pedido nuevo como ítem del backlog el mismo día. |
+| Publicar por lotes: dos publicaciones verificadas (4 y 7-nov) en vez de una por arreglo. | Las 6 pruebas que dependen del correo real y del celular del equipo siguen sin hacerse. | El Product Owner las hace como DOC-05 en la primera semana del Sprint 31. |
+| El Product Owner entregó a tiempo los datos del negocio y MEJ-34 dejó de estar bloqueado. | Del 8 al 13 de noviembre no hubo actividad registrada. | Revisar el tablero a mitad de sprint (miércoles de la semana 2). |
 
 ## 🔎 Evidencia verificable
 
 - 4-nov-2026 — Backend `a02c525` «Correo al negocio por cada pedido, ciudad obligatoria y precio opcional al editar producto»; frontend `c637de2` «Ciudad obligatoria y aviso de envío, aviso de pago destacado y precio opcional».
 - 4-nov-2026 — Verificado en producción: el servidor rechaza un pedido sin ciudad (`CIUDAD_OBLIGATORIA`); la tienda publicada (`main-4J2CEYBL.js`) muestra la ciudad en rojo con su mensaje sin enviar el pedido, el aviso dorado animado y «Envío no incluido» en la ficha y el carrito; el mensaje «El precio debe ser mayor que cero» ya no existe en el código publicado.
+- 7-nov-2026 — Backend `f846238` «Pruebas por HU: correcciones, botón Agotado y una sola descripción por material»; frontend `b78561e`.
+- 7-nov-2026 — Publicación verificada en el sitio real el mismo día; la migración de «una sola descripción por material» corrió una vez en producción.
+- Wiki — sección «11. Pruebas» en las 31 historias y página [19. Plan de Pruebas](19.-Plan-de-Pruebas).
 
 ---
 
 | | |
 |---|---|
 | **Sprint anterior** | [← Sprint 29](Sprint-29) |
-| **Sprint siguiente** | [18. Métricas del Proyecto →](18.-Métricas-del-Proyecto) |
+| **Sprint siguiente** | [Sprint 31 →](Sprint-31) |
 | **Índices** | [16. Metodología Scrum](16.-Metodología-Scrum) · [17. Product Backlog](17.-Product-Backlog) · [18. Métricas](18.-Métricas-del-Proyecto) |
