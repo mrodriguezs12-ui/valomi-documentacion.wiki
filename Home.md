@@ -1,6 +1,6 @@
 # 📋 Aplicativo Web Inteligente — Muebles Valomi
 
-> *"Cada Detalle Importa"*
+> *"Convertimos espacios vacíos en hogares llenos de vida."* — Valomi Tapicería y Muebles
 
 ---
 
